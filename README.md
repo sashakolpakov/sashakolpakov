@@ -42,7 +42,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
 ## 📊 Repository Clone Leaderboard
 
 <!-- CLONE-STATS:START -->
-<sub>Last updated at 07:11 on 11/28/2026</sub>
+<sub>Last updated at 06:43 on 11/29/2026</sub>
 
 <table>
   <thead>
@@ -59,10 +59,10 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     <tr>
       <td align="right"><code>1</code></td>
       <td><a href="https://github.com/sashakolpakov/dire-rapids"><code>dire-rapids</code></a></td>
-      <td align="right"><code>29948</code></td>
+      <td align="right"><code>30110</code></td>
       <td align="right"><code>6</code></td>
       <td><a href="https://github.com/sashakolpakov/bayesilisk"><code>bayesilisk</code></a></td>
-      <td align="right"><code>1448</code></td>
+      <td align="right"><code>1465</code></td>
     </tr>
     <tr>
       <td align="right"><code>2</code></td>
@@ -70,7 +70,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
       <td align="right"><code>5489</code></td>
       <td align="right"><code>7</code></td>
       <td><a href="https://github.com/sashakolpakov/math_gkm"><code>math_gkm</code></a></td>
-      <td align="right"><code>1024</code></td>
+      <td align="right"><code>1027</code></td>
     </tr>
     <tr>
       <td align="right"><code>3</code></td>
@@ -78,7 +78,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
       <td align="right"><code>1959</code></td>
       <td align="right"><code>8</code></td>
       <td><a href="https://github.com/sashakolpakov/homological-stability-repro"><code>homological-stability-repro</code></a></td>
-      <td align="right"><code>690</code></td>
+      <td align="right"><code>691</code></td>
     </tr>
     <tr>
       <td align="right"><code>4</code></td>
