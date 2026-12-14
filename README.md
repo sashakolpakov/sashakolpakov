@@ -42,7 +42,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
 ## 📊 Repository Clone Leaderboard
 
 <!-- CLONE-STATS:START -->
-<sub>Last updated at 12:44 on 12/13/2026</sub>
+<sub>Last updated at 13:24 on 12/14/2026</sub>
 
 <table>
   <thead>
@@ -59,42 +59,42 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     <tr>
       <td align="right"><code>1</code></td>
       <td><a href="https://github.com/sashakolpakov/dire-rapids"><code>dire-rapids</code></a></td>
-      <td align="right"><code>30309</code></td>
+      <td align="right"><code>30346</code></td>
       <td align="right"><code>6</code></td>
-      <td><a href="https://github.com/sashakolpakov/murakamis_dream"><code>murakamis_dream</code></a></td>
-      <td align="right"><code>1555</code></td>
+      <td><a href="https://github.com/sashakolpakov/CoxeterPolytopes"><code>CoxeterPolytopes</code></a></td>
+      <td align="right"><code>2440</code></td>
     </tr>
     <tr>
       <td align="right"><code>2</code></td>
       <td><a href="https://github.com/sashakolpakov/gkm"><code>gkm</code></a></td>
-      <td align="right"><code>5516</code></td>
+      <td align="right"><code>5518</code></td>
       <td align="right"><code>7</code></td>
-      <td><a href="https://github.com/sashakolpakov/bayesilisk"><code>bayesilisk</code></a></td>
-      <td align="right"><code>1472</code></td>
+      <td><a href="https://github.com/sashakolpakov/human_compression"><code>human_compression</code></a></td>
+      <td align="right"><code>1973</code></td>
     </tr>
     <tr>
       <td align="right"><code>3</code></td>
-      <td><a href="https://github.com/sashakolpakov/CoxeterPolytopes"><code>CoxeterPolytopes</code></a></td>
-      <td align="right"><code>2438</code></td>
+      <td><a href="https://github.com/sashakolpakov/wimmelbilder"><code>wimmelbilder</code></a></td>
+      <td align="right"><code>4145</code></td>
       <td align="right"><code>8</code></td>
-      <td><a href="https://github.com/sashakolpakov/sphere"><code>sphere</code></a></td>
-      <td align="right"><code>1172</code></td>
+      <td><a href="https://github.com/sashakolpakov/murakamis_dream"><code>murakamis_dream</code></a></td>
+      <td align="right"><code>1568</code></td>
     </tr>
     <tr>
       <td align="right"><code>4</code></td>
-      <td><a href="https://github.com/sashakolpakov/wimmelbilder"><code>wimmelbilder</code></a></td>
-      <td align="right"><code>2322</code></td>
+      <td><a href="https://github.com/sashakolpakov/lehmer"><code>lehmer</code></a></td>
+      <td align="right"><code>3303</code></td>
       <td align="right"><code>9</code></td>
-      <td><a href="https://github.com/sashakolpakov/math_gkm"><code>math_gkm</code></a></td>
-      <td align="right"><code>1059</code></td>
+      <td><a href="https://github.com/sashakolpakov/bayesilisk"><code>bayesilisk</code></a></td>
+      <td align="right"><code>1475</code></td>
     </tr>
     <tr>
       <td align="right"><code>5</code></td>
-      <td><a href="https://github.com/sashakolpakov/human_compression"><code>human_compression</code></a></td>
-      <td align="right"><code>1971</code></td>
+      <td><a href="https://github.com/sashakolpakov/sphere"><code>sphere</code></a></td>
+      <td align="right"><code>2909</code></td>
       <td align="right"><code>10</code></td>
       <td><a href="https://github.com/sashakolpakov/hooiwagen"><code>hooiwagen</code></a></td>
-      <td align="right"><code>994</code></td>
+      <td align="right"><code>1299</code></td>
     </tr>
   </tbody>
 </table>
