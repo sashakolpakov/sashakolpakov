@@ -42,7 +42,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
 ## 📊 Repository Clone Leaderboard
 
 <!-- CLONE-STATS:START -->
-<sub>Last updated at 11:29 on 12/16/2026</sub>
+<sub>Last updated at 05:20 on 12/17/2026</sub>
 
 <table>
   <thead>
@@ -59,7 +59,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     <tr>
       <td align="right"><code>1</code></td>
       <td><a href="https://github.com/sashakolpakov/dire-rapids"><code>dire-rapids</code></a></td>
-      <td align="right"><code>30367</code></td>
+      <td align="right"><code>30371</code></td>
       <td align="right"><code>6</code></td>
       <td><a href="https://github.com/sashakolpakov/CoxeterPolytopes"><code>CoxeterPolytopes</code></a></td>
       <td align="right"><code>2443</code></td>
@@ -74,16 +74,16 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     </tr>
     <tr>
       <td align="right"><code>3</code></td>
-      <td><a href="https://github.com/sashakolpakov/lehmer"><code>lehmer</code></a></td>
-      <td align="right"><code>4627</code></td>
+      <td><a href="https://github.com/sashakolpakov/sphere"><code>sphere</code></a></td>
+      <td align="right"><code>5127</code></td>
       <td align="right"><code>8</code></td>
       <td><a href="https://github.com/sashakolpakov/murakamis_dream"><code>murakamis_dream</code></a></td>
-      <td align="right"><code>1572</code></td>
+      <td align="right"><code>1589</code></td>
     </tr>
     <tr>
       <td align="right"><code>4</code></td>
-      <td><a href="https://github.com/sashakolpakov/sphere"><code>sphere</code></a></td>
-      <td align="right"><code>4558</code></td>
+      <td><a href="https://github.com/sashakolpakov/lehmer"><code>lehmer</code></a></td>
+      <td align="right"><code>4627</code></td>
       <td align="right"><code>9</code></td>
       <td><a href="https://github.com/sashakolpakov/bayesilisk"><code>bayesilisk</code></a></td>
       <td align="right"><code>1477</code></td>
