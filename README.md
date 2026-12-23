@@ -42,7 +42,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
 ## 📊 Repository Clone Leaderboard
 
 <!-- CLONE-STATS:START -->
-<sub>Last updated at 06:09 on 12/22/2026</sub>
+<sub>Last updated at 05:31 on 12/23/2026</sub>
 
 <table>
   <thead>
@@ -67,15 +67,15 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     <tr>
       <td align="right"><code>2</code></td>
       <td><a href="https://github.com/sashakolpakov/sphere"><code>sphere</code></a></td>
-      <td align="right"><code>14089</code></td>
+      <td align="right"><code>16514</code></td>
       <td align="right"><code>7</code></td>
       <td><a href="https://github.com/sashakolpakov/CoxeterPolytopes"><code>CoxeterPolytopes</code></a></td>
-      <td align="right"><code>2449</code></td>
+      <td align="right"><code>2458</code></td>
     </tr>
     <tr>
       <td align="right"><code>3</code></td>
       <td><a href="https://github.com/sashakolpakov/lehmer"><code>lehmer</code></a></td>
-      <td align="right"><code>9920</code></td>
+      <td align="right"><code>10697</code></td>
       <td align="right"><code>8</code></td>
       <td><a href="https://github.com/sashakolpakov/human_compression"><code>human_compression</code></a></td>
       <td align="right"><code>1974</code></td>
@@ -83,15 +83,15 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     <tr>
       <td align="right"><code>4</code></td>
       <td><a href="https://github.com/sashakolpakov/gkm"><code>gkm</code></a></td>
-      <td align="right"><code>5540</code></td>
+      <td align="right"><code>5542</code></td>
       <td align="right"><code>9</code></td>
       <td><a href="https://github.com/sashakolpakov/murakamis_dream"><code>murakamis_dream</code></a></td>
-      <td align="right"><code>1590</code></td>
+      <td align="right"><code>1592</code></td>
     </tr>
     <tr>
       <td align="right"><code>5</code></td>
       <td><a href="https://github.com/sashakolpakov/wimmelbilder"><code>wimmelbilder</code></a></td>
-      <td align="right"><code>4754</code></td>
+      <td align="right"><code>4766</code></td>
       <td align="right"><code>10</code></td>
       <td><a href="https://github.com/sashakolpakov/bayesilisk"><code>bayesilisk</code></a></td>
       <td align="right"><code>1484</code></td>
