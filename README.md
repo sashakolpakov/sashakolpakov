@@ -42,7 +42,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
 ## 📊 Repository Clone Leaderboard
 
 <!-- CLONE-STATS:START -->
-<sub>Last updated at 05:20 on 12/26/2026</sub>
+<sub>Last updated at 05:06 on 12/27/2026</sub>
 
 <table>
   <thead>
@@ -59,26 +59,26 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     <tr>
       <td align="right"><code>1</code></td>
       <td><a href="https://github.com/sashakolpakov/dire-rapids"><code>dire-rapids</code></a></td>
-      <td align="right"><code>30415</code></td>
+      <td align="right"><code>30429</code></td>
       <td align="right"><code>6</code></td>
       <td><a href="https://github.com/sashakolpakov/hooiwagen"><code>hooiwagen</code></a></td>
-      <td align="right"><code>4139</code></td>
+      <td align="right"><code>4227</code></td>
     </tr>
     <tr>
       <td align="right"><code>2</code></td>
-      <td><a href="https://github.com/sashakolpakov/sphere"><code>sphere</code></a></td>
-      <td align="right"><code>17013</code></td>
+      <td><a href="https://github.com/sashakolpakov/lehmer"><code>lehmer</code></a></td>
+      <td align="right"><code>17072</code></td>
       <td align="right"><code>7</code></td>
       <td><a href="https://github.com/sashakolpakov/CoxeterPolytopes"><code>CoxeterPolytopes</code></a></td>
-      <td align="right"><code>2459</code></td>
+      <td align="right"><code>2468</code></td>
     </tr>
     <tr>
       <td align="right"><code>3</code></td>
-      <td><a href="https://github.com/sashakolpakov/lehmer"><code>lehmer</code></a></td>
-      <td align="right"><code>12930</code></td>
+      <td><a href="https://github.com/sashakolpakov/sphere"><code>sphere</code></a></td>
+      <td align="right"><code>17040</code></td>
       <td align="right"><code>8</code></td>
       <td><a href="https://github.com/sashakolpakov/human_compression"><code>human_compression</code></a></td>
-      <td align="right"><code>1975</code></td>
+      <td align="right"><code>1976</code></td>
     </tr>
     <tr>
       <td align="right"><code>4</code></td>
@@ -86,7 +86,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
       <td align="right"><code>5553</code></td>
       <td align="right"><code>9</code></td>
       <td><a href="https://github.com/sashakolpakov/murakamis_dream"><code>murakamis_dream</code></a></td>
-      <td align="right"><code>1593</code></td>
+      <td align="right"><code>1594</code></td>
     </tr>
     <tr>
       <td align="right"><code>5</code></td>
@@ -94,7 +94,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
       <td align="right"><code>4781</code></td>
       <td align="right"><code>10</code></td>
       <td><a href="https://github.com/sashakolpakov/bayesilisk"><code>bayesilisk</code></a></td>
-      <td align="right"><code>1485</code></td>
+      <td align="right"><code>1487</code></td>
     </tr>
   </tbody>
 </table>
