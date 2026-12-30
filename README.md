@@ -42,7 +42,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
 ## 📊 Repository Clone Leaderboard
 
 <!-- CLONE-STATS:START -->
-<sub>Last updated at 06:39 on 12/29/2026</sub>
+<sub>Last updated at 05:44 on 12/30/2026</sub>
 
 <table>
   <thead>
@@ -62,15 +62,15 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
       <td align="right"><code>30443</code></td>
       <td align="right"><code>6</code></td>
       <td><a href="https://github.com/sashakolpakov/hooiwagen"><code>hooiwagen</code></a></td>
-      <td align="right"><code>4399</code></td>
+      <td align="right"><code>4464</code></td>
     </tr>
     <tr>
       <td align="right"><code>2</code></td>
       <td><a href="https://github.com/sashakolpakov/lehmer"><code>lehmer</code></a></td>
-      <td align="right"><code>17317</code></td>
+      <td align="right"><code>17367</code></td>
       <td align="right"><code>7</code></td>
       <td><a href="https://github.com/sashakolpakov/CoxeterPolytopes"><code>CoxeterPolytopes</code></a></td>
-      <td align="right"><code>2484</code></td>
+      <td align="right"><code>2516</code></td>
     </tr>
     <tr>
       <td align="right"><code>3</code></td>
@@ -78,12 +78,12 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
       <td align="right"><code>17063</code></td>
       <td align="right"><code>8</code></td>
       <td><a href="https://github.com/sashakolpakov/human_compression"><code>human_compression</code></a></td>
-      <td align="right"><code>1979</code></td>
+      <td align="right"><code>1983</code></td>
     </tr>
     <tr>
       <td align="right"><code>4</code></td>
       <td><a href="https://github.com/sashakolpakov/gkm"><code>gkm</code></a></td>
-      <td align="right"><code>5554</code></td>
+      <td align="right"><code>5556</code></td>
       <td align="right"><code>9</code></td>
       <td><a href="https://github.com/sashakolpakov/murakamis_dream"><code>murakamis_dream</code></a></td>
       <td align="right"><code>1601</code></td>

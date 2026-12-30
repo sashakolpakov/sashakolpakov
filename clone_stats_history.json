@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:39:01Z",
+  "generated_at": "2026-12-30T05:44:02Z",
   "owner": "sashakolpakov",
   "repos": {
     "24-cell-colouring": {
@@ -715,12 +715,15 @@
         },
         "2026-12-28": {
           "count": 1
+        },
+        "2026-12-29": {
+          "count": 0
         }
       },
       "description": "Ancillary files for arXiv:2009.09995",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/24-cell-colouring",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "CoxeterPolytopes": {
       "archived": false,
@@ -967,12 +970,15 @@
         },
         "2026-12-27": {
           "count": 16
+        },
+        "2026-12-28": {
+          "count": 32
         }
       },
       "description": "Hyperbolic Coxeter polytopes: dimension bounds, six manuscripts, exact certificates and selected Lean verification.",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/CoxeterPolytopes",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "GaussianKnots": {
       "archived": false,
@@ -1674,7 +1680,7 @@
       "description": "Random projected-simplex stick knots: manuscript, experiments, Sphinx docs, and Lean verification.",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/GaussianKnots",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "PseudoArithmetic": {
       "archived": false,
@@ -2155,12 +2161,15 @@
         },
         "2026-12-27": {
           "count": 4
+        },
+        "2026-12-28": {
+          "count": 6
         }
       },
       "description": "Exact certificates and Lean formalization for non-pseudo-arithmetic hyperbolic 4-manifolds",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/PseudoArithmetic",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "SatorArepo": {
       "archived": false,
@@ -2872,12 +2881,18 @@
         },
         "2026-12-27": {
           "count": 1
+        },
+        "2026-12-28": {
+          "count": 1
+        },
+        "2026-12-29": {
+          "count": 0
         }
       },
       "description": "MoE authorship-evidence workbench",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/SatorArepo",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "StickNumbers": {
       "archived": false,
@@ -3372,7 +3387,7 @@
       "description": "Asymptotic counting of knot types by stick number: manuscript, reproducibility code, Sphinx docs, and Lean verification.",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/StickNumbers",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "UATX-Projects": {
       "archived": false,
@@ -4086,7 +4101,7 @@
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/UATX-Projects",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "ampi": {
       "archived": false,
@@ -4798,12 +4813,18 @@
         },
         "2026-12-27": {
           "count": 3
+        },
+        "2026-12-28": {
+          "count": 2
+        },
+        "2026-12-29": {
+          "count": 0
         }
       },
       "description": "ANN index for live, mutable vector collections",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/ampi",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "arithmetic-trace-rigidity": {
       "archived": false,
@@ -5134,12 +5155,15 @@
         },
         "2026-12-27": {
           "count": 2
+        },
+        "2026-12-28": {
+          "count": 6
         }
       },
       "description": "Research manuscripts and formal certificates on trace sparsity, arithmeticity, and trace rigidity",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/arithmetic-trace-rigidity",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "bayesilisk": {
       "archived": false,
@@ -5859,7 +5883,7 @@
       "description": "Deterministic local layer for permission, entitlement, route, and data-boundary sitting over Playwright, with Grassmann attention, and LLM-generated scenario-proposal workflows gated by a finite-state verifier.",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/bayesilisk",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "benford-experiment": {
       "archived": false,
@@ -6571,12 +6595,15 @@
         },
         "2026-12-27": {
           "count": 0
+        },
+        "2026-12-28": {
+          "count": 1
         }
       },
       "description": "Benford's law emerging from Turing ensembles ",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/benford-experiment",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "borsuk-finite": {
       "archived": false,
@@ -6633,7 +6660,7 @@
       "description": "Lean 4 proof that a finite set in Euclidean dimension 44 needs at least 46 smaller-diameter parts. Includes two further research drafts and proof audits.",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/borsuk-finite",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "borsuk-parity": {
       "archived": false,
@@ -6682,12 +6709,15 @@
         },
         "2026-12-27": {
           "count": 34
+        },
+        "2026-12-28": {
+          "count": 40
         }
       },
       "description": "Borsuk partitions, diameter chords and images of projective spaces. One manuscript with Lean 4 proofs of the parity bound and middle chord estimates, and exact numerical certificates.",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/borsuk-parity",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "burau-switch": {
       "archived": false,
@@ -7407,7 +7437,7 @@
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/burau-switch",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "butson_towers": {
       "archived": false,
@@ -7552,12 +7582,15 @@
         },
         "2026-12-27": {
           "count": 0
+        },
+        "2026-12-28": {
+          "count": 5
         }
       },
       "description": "Exact scalar restriction towers, flat Hadamard constructions, and Lean verification",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/butson_towers",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "collatz-phase": {
       "archived": false,
@@ -8269,12 +8302,15 @@
         },
         "2026-12-27": {
           "count": 0
+        },
+        "2026-12-28": {
+          "count": 2
         }
       },
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/collatz-phase",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "copenhagen": {
       "archived": false,
@@ -8994,7 +9030,7 @@
       "description": "A fully dynamic approximate nearest neighbor index built on Inverted File Index",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/copenhagen",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "crystallographic-packings": {
       "archived": false,
@@ -9706,12 +9742,15 @@
         },
         "2026-12-27": {
           "count": 1
+        },
+        "2026-12-28": {
+          "count": 3
         }
       },
       "description": "Ancillary files for arXiv:2203.01973 ",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/crystallographic-packings",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "dire-jax": {
       "archived": false,
@@ -10423,12 +10462,15 @@
         },
         "2026-12-27": {
           "count": 7
+        },
+        "2026-12-28": {
+          "count": 10
         }
       },
       "description": "DImensionality REduction in JAX",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/dire-jax",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "dire-neo4j": {
       "archived": false,
@@ -11142,7 +11184,7 @@
       "description": "Neo4j-native DiRe graph layout and topology-preserving embedding plugin",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/dire-neo4j",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "dire-rapids": {
       "archived": false,
@@ -11862,7 +11904,7 @@
       "description": "DiRe accelerated by PyTorch, PyKeOps and cuVS ",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/dire-rapids",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "dodecahedron-colouring": {
       "archived": false,
@@ -12574,12 +12616,15 @@
         },
         "2026-12-27": {
           "count": 1
+        },
+        "2026-12-28": {
+          "count": 1
         }
       },
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/dodecahedron-colouring",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "dyadic-quant": {
       "archived": false,
@@ -13182,7 +13227,7 @@
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/dyadic-quant",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "einit": {
       "archived": false,
@@ -13894,12 +13939,15 @@
         },
         "2026-12-27": {
           "count": 26
+        },
+        "2026-12-28": {
+          "count": 12
         }
       },
       "description": "Fast and robust initialization for Iterative Closest Point",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/einit",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "elias-renorm": {
       "archived": false,
@@ -14608,12 +14656,15 @@
         },
         "2026-12-27": {
           "count": 0
+        },
+        "2026-12-28": {
+          "count": 1
         }
       },
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/elias-renorm",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "fast-twed": {
       "archived": false,
@@ -15325,12 +15376,15 @@
         },
         "2026-12-27": {
           "count": 0
+        },
+        "2026-12-28": {
+          "count": 1
         }
       },
       "description": "TWED algorithm in Numba",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/fast-twed",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "gkm": {
       "archived": false,
@@ -16042,12 +16096,15 @@
         },
         "2026-12-27": {
           "count": 0
+        },
+        "2026-12-28": {
+          "count": 2
         }
       },
       "description": "G\u00f6del-Kolmogorov Machine: Self-improving agents with free energy optimization",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/gkm",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "graphem-rapids": {
       "archived": false,
@@ -16759,12 +16816,15 @@
         },
         "2026-12-27": {
           "count": 8
+        },
+        "2026-12-28": {
+          "count": 8
         }
       },
       "description": "Graph embedding for influence maximization in networks",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/graphem-rapids",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "homological-stability-repro": {
       "archived": false,
@@ -17484,7 +17544,7 @@
       "description": "Reproducibility suite for arXiv:2503.03156",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/homological-stability-repro",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "hooiwagen": {
       "archived": false,
@@ -17608,12 +17668,15 @@
         },
         "2026-12-27": {
           "count": 65
+        },
+        "2026-12-28": {
+          "count": 65
         }
       },
       "description": "Quantum approaches to SVP/CVP",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/hooiwagen",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "human_compression": {
       "archived": false,
@@ -17896,12 +17959,15 @@
         },
         "2026-12-28": {
           "count": 1
+        },
+        "2026-12-29": {
+          "count": 4
         }
       },
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/human_compression",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "icp-init": {
       "archived": false,
@@ -18621,7 +18687,7 @@
       "description": "Robust ICP initialization",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/icp-init",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "info-geometry-umap": {
       "archived": false,
@@ -19341,7 +19407,7 @@
       "description": "Information geometry of UMAP",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/info-geometry-umap",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "lehmer": {
       "archived": false,
@@ -19429,12 +19495,18 @@
         },
         "2026-12-27": {
           "count": 89
+        },
+        "2026-12-28": {
+          "count": 28
+        },
+        "2026-12-29": {
+          "count": 22
         }
       },
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/lehmer",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "linalg-lec": {
       "archived": false,
@@ -20146,12 +20218,15 @@
         },
         "2026-12-27": {
           "count": 1
+        },
+        "2026-12-28": {
+          "count": 4
         }
       },
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/linalg-lec",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "math_gkm": {
       "archived": false,
@@ -20413,12 +20488,15 @@
         },
         "2026-12-27": {
           "count": 6
+        },
+        "2026-12-28": {
+          "count": 8
         }
       },
       "description": "Autonomous mathematical research in Lean: Godel-machine models, proof discovery, and audited Agoh and Markov experiments.",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/math_gkm",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "monty-3d": {
       "archived": false,
@@ -21138,7 +21216,7 @@
       "description": "SageMath worksheet for enumeration of Spehner pavings (3-dimensional maps). Ancillary files for arXiv:1712.01418",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/monty-3d",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "mte-pareto": {
       "archived": false,
@@ -21858,7 +21936,7 @@
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/mte-pareto",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "murakamis_dream": {
       "archived": false,
@@ -22089,7 +22167,7 @@
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/murakamis_dream",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "nanoeye": {
       "archived": false,
@@ -22852,12 +22930,18 @@
         },
         "2026-12-27": {
           "count": 12
+        },
+        "2026-12-28": {
+          "count": 1
+        },
+        "2026-12-29": {
+          "count": 0
         }
       },
       "description": "Ancillary files for arXiv:2003.05547",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/non-euclidean-kissing-number",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "plof": {
       "archived": false,
@@ -23569,12 +23653,15 @@
         },
         "2026-12-27": {
           "count": 9
+        },
+        "2026-12-28": {
+          "count": 1
         }
       },
       "description": "Computing faces of Coxeter polytopes (arXiv:2002.11445)",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/plof",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "pmsm-time-series": {
       "archived": false,
@@ -24294,7 +24381,7 @@
       "description": "Using LSTM recurrent neural network to predict electric motor heat loss",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/pmsm-time-series",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "raional-simplex-geometric": {
       "archived": false,
@@ -24340,12 +24427,15 @@
         },
         "2026-12-29": {
           "count": 0
+        },
+        "2026-12-30": {
+          "count": 0
         }
       },
-      "description": "A geometric approach to the Rational Simplex Problem \u2014 Alexander Kolpakov",
+      "description": "A geometric approach to the Rational Simplex Problem \u2014 Alexander Kolpakov \u00b7 Manuscript, symbolic checks and partial Lean formalization",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/raional-simplex-geometric",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "reya": {
       "archived": false,
@@ -24394,12 +24484,15 @@
         },
         "2026-12-27": {
           "count": 50
+        },
+        "2026-12-28": {
+          "count": 34
         }
       },
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/reya",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "ripple_in_time": {
       "archived": false,
@@ -25111,12 +25204,15 @@
         },
         "2026-12-27": {
           "count": 1
+        },
+        "2026-12-28": {
+          "count": 2
         }
       },
       "description": "",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/ripple_in_time",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "roam": {
       "archived": false,
@@ -25828,12 +25924,18 @@
         },
         "2026-12-27": {
           "count": 0
+        },
+        "2026-12-28": {
+          "count": 1
+        },
+        "2026-12-29": {
+          "count": 1
         }
       },
       "description": "Robust affine feature matching via quadratic assignment on Grassmannians ",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/roam",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "sphere": {
       "archived": false,
@@ -25941,7 +26043,7 @@
       "description": "Triangulations of the three-dimensional sphere",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/sphere",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "spherical-regge-scissors": {
       "archived": false,
@@ -26257,12 +26359,15 @@
         },
         "2026-12-27": {
           "count": 2
+        },
+        "2026-12-28": {
+          "count": 1
         }
       },
       "description": "A self-contained proof of the spherical Regge scissors theorem",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/spherical-regge-scissors",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "structure-functions": {
       "archived": false,
@@ -26974,12 +27079,18 @@
         },
         "2026-12-27": {
           "count": 1
+        },
+        "2026-12-28": {
+          "count": 1
+        },
+        "2026-12-29": {
+          "count": 0
         }
       },
       "description": "Experiments with model structure functions and model selection",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/structure-functions",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "t-two": {
       "archived": false,
@@ -27048,7 +27159,7 @@
       "description": "Dense matrix multiplication with balanced tensors, cyclic grids and reproducible Metal benchmarks",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/t-two",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "wimmelbilder": {
       "archived": false,
@@ -27192,7 +27303,7 @@
       "description": "Mathematical experiments and Lean proofs about semiprime factorization",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/wimmelbilder",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     },
     "xgb-primes": {
       "archived": false,
@@ -27904,12 +28015,18 @@
         },
         "2026-12-27": {
           "count": 0
+        },
+        "2026-12-28": {
+          "count": 1
+        },
+        "2026-12-29": {
+          "count": 0
         }
       },
       "description": "Prime prediction using XGBoost",
       "fork": false,
       "html_url": "https://github.com/sashakolpakov/xgb-primes",
-      "updated_at": "2026-12-29T06:39:01Z"
+      "updated_at": "2026-12-30T05:44:02Z"
     }
   },
   "version": 1
