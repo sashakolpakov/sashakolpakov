@@ -42,7 +42,7 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
 ## 📊 Repository Clone Leaderboard
 
 <!-- CLONE-STATS:START -->
-<sub>Last updated at 05:44 on 12/30/2026</sub>
+<sub>Last updated at 05:45 on 12/31/2026</sub>
 
 <table>
   <thead>
@@ -59,18 +59,18 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     <tr>
       <td align="right"><code>1</code></td>
       <td><a href="https://github.com/sashakolpakov/dire-rapids"><code>dire-rapids</code></a></td>
-      <td align="right"><code>30443</code></td>
+      <td align="right"><code>30452</code></td>
       <td align="right"><code>6</code></td>
       <td><a href="https://github.com/sashakolpakov/hooiwagen"><code>hooiwagen</code></a></td>
-      <td align="right"><code>4464</code></td>
+      <td align="right"><code>4557</code></td>
     </tr>
     <tr>
       <td align="right"><code>2</code></td>
       <td><a href="https://github.com/sashakolpakov/lehmer"><code>lehmer</code></a></td>
-      <td align="right"><code>17367</code></td>
+      <td align="right"><code>17379</code></td>
       <td align="right"><code>7</code></td>
       <td><a href="https://github.com/sashakolpakov/CoxeterPolytopes"><code>CoxeterPolytopes</code></a></td>
-      <td align="right"><code>2516</code></td>
+      <td align="right"><code>2537</code></td>
     </tr>
     <tr>
       <td align="right"><code>3</code></td>
@@ -83,18 +83,18 @@ I'm Sasha Kolpakov. I have a background in mathematics, ranging from combinatori
     <tr>
       <td align="right"><code>4</code></td>
       <td><a href="https://github.com/sashakolpakov/gkm"><code>gkm</code></a></td>
-      <td align="right"><code>5556</code></td>
+      <td align="right"><code>5557</code></td>
       <td align="right"><code>9</code></td>
       <td><a href="https://github.com/sashakolpakov/murakamis_dream"><code>murakamis_dream</code></a></td>
-      <td align="right"><code>1601</code></td>
+      <td align="right"><code>1605</code></td>
     </tr>
     <tr>
       <td align="right"><code>5</code></td>
       <td><a href="https://github.com/sashakolpakov/wimmelbilder"><code>wimmelbilder</code></a></td>
-      <td align="right"><code>4784</code></td>
+      <td align="right"><code>4785</code></td>
       <td align="right"><code>10</code></td>
       <td><a href="https://github.com/sashakolpakov/bayesilisk"><code>bayesilisk</code></a></td>
-      <td align="right"><code>1494</code></td>
+      <td align="right"><code>1495</code></td>
     </tr>
   </tbody>
 </table>
